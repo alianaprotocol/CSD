@@ -1,5 +1,5 @@
 /* ============================================================
-   智能性能模式 · Smart Performance Tier（稳定版 · Dark Only）
+   智慧效能模式 · Smart Performance Tier（穩定版 · Dark Only）
    ============================================================ */
 window.__perf = (function () {
   var KEY = 'caishen_perf_mode';
@@ -90,8 +90,8 @@ window.__perf = (function () {
       try { localStorage.setItem(KEY, t); } catch (_) {}
     }
     if (!opts.silent && window.__showToast) {
-      var label = t === 'high' ? '高画质' : (t === 'medium' ? '均衡' : '流畅');
-      window.__showToast('性能模式 · ' + label);
+      var label = t === 'high' ? '高畫質' : (t === 'medium' ? '均衡' : '流暢');
+      window.__showToast('效能模式 · ' + label);
     }
   }
 
@@ -144,7 +144,7 @@ window.__perf = (function () {
 try {
   var _p = window.__perf;
   console.info(
-    '%c[财神符] 性能模式:' + _p.tier().toUpperCase() +
+    '%c[財神符] 效能模式:' + _p.tier().toUpperCase() +
     '  (score=' + _p.score +
     ', cores=' + (_p.signals.cores || '未知') +
     ', mem=' + (_p.signals.memory || '未知') + 'G' +
@@ -152,11 +152,11 @@ try {
     ', mobile=' + _p.signals.mobile + ')',
     'color:#ffb700;font-weight:bold'
   );
-  console.info('[财神符] 手动切换: Ctrl/Cmd + Shift + P / 移动端长按区块号  (或 window.__perf.setTier("low"))');
+  console.info('[財神符] 手動切換: Ctrl/Cmd + Shift + P / 行動端長按區塊號  (或 window.__perf.setTier("low"))');
 } catch (_) {}
 
 /* ============================================================
-   模态辅助 · Modal Helpers
+   模態輔助 · Modal Helpers
    ============================================================ */
 var __modalHelpers = (function () {
   var supportsInert = ('inert' in HTMLElement.prototype);
@@ -259,7 +259,7 @@ var __modalHelpers = (function () {
 })();
 
 /* ============================================================
-   财神图 & 金色宝印预加载
+   財神圖 & 金色寶印預載入
    ============================================================ */
 window.__deityState = { ready: false, usable: false, reason: 'loading' };
 window.__deityImg = (function () {
@@ -280,18 +280,18 @@ window.__deityImg = (function () {
     if (testUsable()) {
       window.__deityState.usable = true;
       window.__deityState.reason = 'ready';
-      console.log('[财神符] 财神图已就绪 ✓');
+      console.log('[財神符] 財神圖已就緒 ✓');
     } else {
       window.__deityState.usable = false;
       window.__deityState.reason = 'tainted';
-      console.warn('[财神符] 财神图会污染画布，已自动降级为"财"字替代。');
+      console.warn('[財神符] 財神圖會污染畫布，已自動降級為「財」字替代。');
     }
   };
   img.onerror = function () {
     window.__deityState.ready = false;
     window.__deityState.usable = false;
     window.__deityState.reason = 'notfound';
-    console.warn('[财神符] 找不到 images/caishen.png，已降级为"财"字替代。');
+    console.warn('[財神符] 找不到 images/caishen.png，已降級為「財」字替代。');
   };
   img.src = 'images/caishen.png';
   return img;
@@ -303,11 +303,11 @@ window.__goldenSealImg = (function () {
   img.decoding = 'async';
   img.onload = function () {
     window.__goldenSealState.ready = true;
-    console.log('[财神符] 金色财神宝印已就绪 ✓');
+    console.log('[財神符] 金色財神寶印已就緒 ✓');
   };
   img.onerror = function () {
     window.__goldenSealState.ready = false;
-    console.warn('[财神符] 找不到 images/golden_seal.png，将使用代码绘制的印章。');
+    console.warn('[財神符] 找不到 images/golden_seal.png，將使用程式碼繪製的印章。');
   };
   img.src = 'images/golden_seal.png';
   return img;
@@ -330,7 +330,7 @@ window.__showToast = (function () {
 })();
 
 /* ============================================================
-   HUD 区块号
+   HUD 區塊號
    ============================================================ */
 (function () {
   var el = document.getElementById('blockNum');
@@ -366,8 +366,8 @@ window.__showToast = (function () {
         el.textContent = "#" + data.result.toLocaleString('en-US');
       }
     } catch (error) {
-      console.warn("[财神符] 公共节点响应失败:", error.message);
-      if (el.textContent === "#加载中..." || el.textContent === "") {
+      console.warn("[財神符] 公共節點回應失敗:", error.message);
+      if (el.textContent === "#載入中..." || el.textContent === "") {
         el.textContent = "#--";
       }
     } finally {
@@ -400,7 +400,7 @@ window.__showToast = (function () {
 })();
 
 /* ============================================================
-   ✦ 金属摩擦音效
+   ✦ 金屬摩擦音效
    ============================================================ */
 window.__metalScrape = (function () {
   var audioCtx = null;
@@ -493,7 +493,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   目录项悬停音效
+   目錄項懸停音效
    ============================================================ */
 (function () {
   var items = document.querySelectorAll('.toc-item');
@@ -506,7 +506,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ① 香火粒子系统（Dark Only）
+   ① 香火粒子系統（Dark Only）
    ============================================================ */
 (function () {
   var canvas = document.getElementById('smoke-canvas');
@@ -675,22 +675,22 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ② 赛博庙门 · 财神锦囊 · 今日财神录
+   ② 賽博廟門 · 財神錦囊 · 今日財神錄
    ============================================================ */
 (function () {
   var GAN = ['甲', '乙', '丙', '丁', '戊', '己', '庚', '辛', '壬', '癸'];
   var ZHI = ['子', '丑', '寅', '卯', '辰', '巳', '午', '未', '申', '酉', '戌', '亥'];
-  var JIANCHU = ['建', '除', '满', '平', '定', '执', '破', '危', '成', '收', '开', '闭'];
+  var JIANCHU = ['建', '除', '滿', '平', '定', '執', '破', '危', '成', '收', '開', '閉'];
 
   var JC_YI = [
-    '出行 · 求财 · 祈福', '除旧 · 疗病 · 扫舍', '祭祀 · 开市 · 纳财', '修整 · 嫁娶 · 平治',
-    '祭祀 · 嫁娶 · 修造', '捕捉 · 修造 · 纳福', '破旧 · 求医 · 布新', '安床 · 祭祀 · 祈福',
-    '嫁娶 · 开市 · 入学', '纳财 · 收敛 · 感恩', '开市 · 交易 · 入学', '筑堤 · 收敛 · 静心'
+    '出行 · 求財 · 祈福', '除舊 · 療病 · 掃舍', '祭祀 · 開市 · 納財', '修整 · 嫁娶 · 平治',
+    '祭祀 · 嫁娶 · 修造', '捕捉 · 修造 · 納福', '破舊 · 求醫 · 布新', '安床 · 祭祀 · 祈福',
+    '嫁娶 · 開市 · 入學', '納財 · 收斂 · 感恩', '開市 · 交易 · 入學', '築堤 · 收斂 · 靜心'
   ];
   var JC_JI = [
-    '动土 · 开仓 · 诉讼', '嫁娶 · 远行 · 签约', '服药 · 栽种 · 动土', '开渠 · 栽种 · 远行',
-    '诉讼 · 出行 · 动土', '开市 · 出行 · 动土', '嫁娶 · 开市 · 签约', '登高 · 行船 · 远行',
-    '诉讼 · 动土 · 拆卸', '开市 · 出行 · 动土', '安葬 · 动土 · 诉讼', '开市 · 出行 · 盲动'
+    '動土 · 開倉 · 訴訟', '嫁娶 · 遠行 · 簽約', '服藥 · 栽種 · 動土', '開渠 · 栽種 · 遠行',
+    '訴訟 · 出行 · 動土', '開市 · 出行 · 動土', '嫁娶 · 開市 · 簽約', '登高 · 行船 · 遠行',
+    '訴訟 · 動土 · 拆卸', '開市 · 出行 · 動土', '安葬 · 動土 · 訴訟', '開市 · 出行 · 盲動'
   ];
 
   function getJDN(y, m, d) {
@@ -724,20 +724,20 @@ window.__metalScrape = (function () {
     return (dayZhiIdx - monthZhiIdx + 12) % 12;
   }
   function getCaishenDirection(ganIdx) {
-    return ['东北', '西南', '正北', '正西', '正南'][ganIdx % 5];
+    return ['東北', '西南', '正北', '正西', '正南'][ganIdx % 5];
   }
 
   var RECORDS = [
-    { bless: '恭喜发财', text: '财神到，财运到，开门见喜。' },
-    { bless: '财源滚滚', text: '心诚则灵，香火自旺，财源自来。' },
-    { bless: '招财进宝', text: '只迎财神，不砸财神，长红可期。' },
-    { bless: '金玉满堂', text: '转发一次，上香一炷，福报自积。' },
-    { bless: '日进斗金', text: '财神不渡无缘之人，今日有缘。' },
-    { bless: '八方来财', text: '西方有 Doge，东方有财神。' },
-    { bless: '大吉大利', text: '全球华人，同接一神。' },
-    { bless: '富贵长红', text: '守住财神，账户长红。' },
-    { bless: '红红火火', text: '主题曲一响，财神到现场。' },
-    { bless: '钱包鼓鼓', text: '公屏接财神，钱包开门迎。' }
+    { bless: '恭喜發財', text: '財神到，財運到，開門見喜。' },
+    { bless: '財源滾滾', text: '心誠則靈，香火自旺，財源自來。' },
+    { bless: '招財進寶', text: '只迎財神，不砸財神，長紅可期。' },
+    { bless: '金玉滿堂', text: '轉發一次，上香一炷，福報自積。' },
+    { bless: '日進斗金', text: '財神不渡無緣之人，今日有緣。' },
+    { bless: '八方來財', text: '西方有 Doge，東方有財神。' },
+    { bless: '大吉大利', text: '全球華人，同接一神。' },
+    { bless: '富貴長紅', text: '守住財神，帳戶長紅。' },
+    { bless: '紅紅火火', text: '主題曲一響，財神到現場。' },
+    { bless: '錢包鼓鼓', text: '公屏接財神，錢包開門迎。' }
   ];
 
   var gate       = document.getElementById('gate');
@@ -998,7 +998,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ③ 进度条 + 回到顶部
+   ③ 進度條 + 回到頂部
    ============================================================ */
 (function () {
   var bar = document.getElementById('progress');
@@ -1028,7 +1028,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ④ 香炉进度
+   ④ 香爐進度
    ============================================================ */
 (function () {
   var SECTIONS = ['s0', 's1', 's2', 's3', 's4', 's5'];
@@ -1073,23 +1073,23 @@ window.__metalScrape = (function () {
     if (isFull) censer.classList.add('full');
     else censer.classList.remove('full');
     censer.setAttribute('aria-label',
-      isFull ? '香火已满 6/6，点击领取财神符' : '阅读进度 ' + n + '/6，读完可领财神符');
+      isFull ? '香火已滿 6/6，點擊領取財神符' : '閱讀進度 ' + n + '/6，讀完可領財神符');
     var ctaBtn = document.getElementById('charmCtaBtn');
     var ctaHint = document.getElementById('charmCtaHint');
     if (ctaBtn && ctaHint) {
       if (isFull) {
         ctaBtn.disabled = false;
-        ctaBtn.innerHTML = '<i class="fas fa-scroll" aria-hidden="true"></i> 领取财神符';
-        ctaHint.textContent = '香火已满，财神符可领。';
+        ctaBtn.innerHTML = '<i class="fas fa-scroll" aria-hidden="true"></i> 領取財神符';
+        ctaHint.textContent = '香火已滿，財神符可領。';
       } else {
         ctaBtn.disabled = true;
-        ctaBtn.innerHTML = '<i class="fas fa-lock" aria-hidden="true"></i> 未解锁（' + n + '/6）';
-        ctaHint.textContent = '读完 6 章内容，即可生成属于你的财神符。';
+        ctaBtn.innerHTML = '<i class="fas fa-lock" aria-hidden="true"></i> 未解鎖（' + n + '/6）';
+        ctaHint.textContent = '讀完 6 章內容，即可生成屬於你的財神符。';
       }
     }
     if (!wasFull && isFull) {
       setTimeout(function () {
-        if (window.__showToast) window.__showToast('香火已满 · 财神降临');
+        if (window.__showToast) window.__showToast('香火已滿 · 財神降臨');
       }, 400);
       if (window.__smokeBurst) {
         var r = censer.getBoundingClientRect();
@@ -1164,7 +1164,7 @@ window.__metalScrape = (function () {
     } else {
       var n = getCount();
       var remain = SECTIONS.length - n;
-      if (window.__showToast) window.__showToast('再读完 ' + remain + ' 章，即可领取财神符');
+      if (window.__showToast) window.__showToast('再讀完 ' + remain + ' 章，即可領取財神符');
       censer.style.transform = 'translateY(-4px) scale(.98)';
       setTimeout(function () { censer.style.transform = ''; }, 180);
     }
@@ -1176,7 +1176,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ⑤ 财神符生成（Dark Only）
+   ⑤ 財神符生成（Dark Only）
    ============================================================ */
 (function () {
   var modal = document.getElementById('charmModal');
@@ -1201,10 +1201,10 @@ window.__metalScrape = (function () {
     var jdn = getJDN(today.getFullYear(), today.getMonth() + 1, today.getDate());
     var ganIdx = (jdn + 9) % 10;
     var zhiIdx = (jdn + 1) % 12;
-    var BLESS = ['恭喜发财','财源滚滚','招财进宝','金玉满堂','日进斗金','八方来财','大吉大利','富贵长红','红红火火','钱包鼓鼓'];
+    var BLESS = ['恭喜發財','財源滾滾','招財進寶','金玉滿堂','日進斗金','八方來財','大吉大利','富貴長紅','紅紅火火','錢包鼓鼓'];
     return {
       label: BLESS[Math.floor(Math.random() * BLESS.length)],
-      text: GAN[ganIdx] + ZHI[zhiIdx] + '日 · 财神方位' + ['东北','西南','正北','正西','正南'][ganIdx % 5]
+      text: GAN[ganIdx] + ZHI[zhiIdx] + '日 · 財神方位' + ['東北','西南','正北','正西','正南'][ganIdx % 5]
     };
   }
 
@@ -1239,7 +1239,7 @@ window.__metalScrape = (function () {
     ctx.fillStyle = T.borderOuter;
     ctx.font = '900 ' + Math.round(size * 0.4) + 'px "Noto Serif SC", serif';
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.fillText('财', 0, -size * 0.15);
+    ctx.fillText('財', 0, -size * 0.15);
     ctx.fillText('神', 0, size * 0.22);
     ctx.restore();
   }
@@ -1289,7 +1289,7 @@ window.__metalScrape = (function () {
     ctx.fillStyle = '#1a0609';
     ctx.font = '900 ' + Math.round(size * 0.5) + 'px "Noto Serif SC", serif';
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.fillText('财', cx, cy);
+    ctx.fillText('財', cx, cy);
   }
 
   function addCanvasNoise(ctx, W, H) {
@@ -1333,7 +1333,7 @@ window.__metalScrape = (function () {
         day: lunarDay
       };
     } catch (e) {
-      console.warn('[财神符] Intl 农历计算失败，使用兜底', e);
+      console.warn('[財神符] Intl 農曆計算失敗，使用備用值', e);
       return { year: '丙午', month: '九月', day: '初五' };
     }
   }
@@ -1415,7 +1415,7 @@ window.__metalScrape = (function () {
 
     drawDeity(ctx, W / 2, 460, 560);
 
-    draw3DText(ctx, '财 神 符', W / 2, 840,
+    draw3DText(ctx, '財 神 符', W / 2, 840,
       '900 150px "Noto Serif SC", "Songti SC", serif',
       T.titleColor, T.titleGlow, 12);
 
@@ -1453,8 +1453,8 @@ window.__metalScrape = (function () {
       T.signColor, T.signGlow, 6);
 
     var SLOGANS = [
-      '五路财神 · 八方来财', '招财进宝 · 日进斗金', '金库充盈 · 银库满仓',
-      '财星高照 · 鸿运当头', '正财偏财 · 滚滚而来', '福禄双全 · 富贵盈门'
+      '五路財神 · 八方來財', '招財進寶 · 日進斗金', '金庫充盈 · 銀庫滿倉',
+      '財星高照 · 鴻運當頭', '正財偏財 · 滾滾而來', '福祿雙全 · 富貴盈門'
     ];
     var randomSlogan = SLOGANS[Math.floor(Math.random() * SLOGANS.length)];
     draw3DText(ctx, randomSlogan, W / 2, 1290,
@@ -1463,7 +1463,7 @@ window.__metalScrape = (function () {
 
     ctx.fillStyle = T.textMuted;
     ctx.font = '500 36px "Noto Serif SC", serif';
-    ctx.fillText('财神到，财运到', W / 2, 1370);
+    ctx.fillText('財神到，財運到', W / 2, 1370);
 
     ctx.fillStyle = T.cornerColor;
     ctx.font = '700 34px "Noto Serif SC", "Songti SC", serif';
@@ -1471,7 +1471,7 @@ window.__metalScrape = (function () {
 
     ctx.fillStyle = T.titleColor;
     ctx.font = '700 34px "Noto Serif SC", "Songti SC", serif';
-    ctx.fillText('农历 ' + lunar.year + '年 ' + lunar.month + ' ' + lunar.day, W / 2, 1500);
+    ctx.fillText('農曆 ' + lunar.year + '年 ' + lunar.month + ' ' + lunar.day, W / 2, 1500);
 
     var sealSize = 300;
     var sealX = (W - sealSize) / 2;
@@ -1492,15 +1492,15 @@ window.__metalScrape = (function () {
     try {
       return canvas.toDataURL('image/png');
     } catch (e) {
-      console.error('[财神符] 导出失败：', e);
-      throw new Error('画布导出失败，请用 http(s):// 打开页面后重试');
+      console.error('[財神符] 匯出失敗：', e);
+      throw new Error('畫布匯出失敗，請用 http(s):// 開啟頁面後重試');
     }
   }
 
   function openCharm() {
     var state = window.__deityState || {};
     if (!state.ready && state.reason === 'loading') {
-      if (window.__showToast) window.__showToast('正在请财神入符…');
+      if (window.__showToast) window.__showToast('正在請財神入符…');
       var waitStart = Date.now();
       var check = setInterval(function () {
         var s = window.__deityState || {};
@@ -1518,8 +1518,8 @@ window.__metalScrape = (function () {
       currentDataUrl = generateCharm();
       img.src = currentDataUrl;
     } catch (err) {
-      console.error('[财神符] 生成失败：', err);
-      var msg = (err && err.message) ? err.message.split('\n')[0] : '生成失败';
+      console.error('[財神符] 生成失敗：', err);
+      var msg = (err && err.message) ? err.message.split('\n')[0] : '生成失敗';
       if (window.__showToast) window.__showToast(msg);
       return;
     }
@@ -1556,9 +1556,9 @@ window.__metalScrape = (function () {
       if (!currentDataUrl) return;
       var a = document.createElement('a');
       a.href = currentDataUrl;
-      a.download = '财神符-' + Date.now() + '.png';
+      a.download = '財神符-' + Date.now() + '.png';
       document.body.appendChild(a); a.click(); document.body.removeChild(a);
-      if (window.__showToast) window.__showToast('财神符已保存');
+      if (window.__showToast) window.__showToast('財神符已保存');
     });
   }
 
@@ -1568,10 +1568,10 @@ window.__metalScrape = (function () {
       if (navigator.share && navigator.canShare) {
         try {
           fetch(currentDataUrl).then(function (r) { return r.blob(); }).then(function (blob) {
-            var file = new File([blob], '财神符.png', { type: 'image/png' });
+            var file = new File([blob], '財神符.png', { type: 'image/png' });
             var shareData = {
-              title: '$财神DAO · 我的财神符',
-              text: '财神到，财运到。只迎财神，不砸财神。',
+              title: '$財神DAO · 我的財神符',
+              text: '財神到，財運到。只迎財神，不砸財神。',
               files: [file]
             };
             if (navigator.canShare(shareData)) return navigator.share(shareData);
@@ -1585,15 +1585,15 @@ window.__metalScrape = (function () {
   }
 
   function copyFallback() {
-    var text = '$财神DAO · 全球华人第一文化 Meme IP\n财神到，财运到。只迎财神，不砸财神。\n' + location.href;
+    var text = '$財神DAO · 全球華人第一文化 Meme IP\n財神到，財運到。只迎財神，不砸財神。\n' + location.href;
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(function () {
-        if (window.__showToast) window.__showToast('文案已复制，去分享吧');
+        if (window.__showToast) window.__showToast('文案已複製，去分享吧');
       }).catch(function () {
-        if (window.__showToast) window.__showToast('请长按图片保存后分享');
+        if (window.__showToast) window.__showToast('請長按圖片保存後分享');
       });
     } else {
-      if (window.__showToast) window.__showToast('请长按图片保存后分享');
+      if (window.__showToast) window.__showToast('請長按圖片保存後分享');
     }
   }
 
@@ -1606,7 +1606,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ⑥ 社交图片加载失败回退
+   ⑥ 社交圖片載入失敗回退
    ============================================================ */
 (function () {
   var imgs = document.querySelectorAll('.social-img');
@@ -1630,7 +1630,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ✦ 文化基因组扫描仪
+   ✦ 文化基因組掃描儀
    ============================================================ */
 (function () {
   var scanner = document.getElementById('cultureScanner');
@@ -1679,7 +1679,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ✦ 缘起 · 请柬
+   ✦ 緣起 · 請柬
    ============================================================ */
 (function () {
   var root = document.getElementById('csInvitation');
@@ -1717,7 +1717,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ✦ 赛博财神庙
+   ✦ 賽博財神廟
    ============================================================ */
 (function () {
   var root = document.getElementById('cyberTemple');
@@ -1745,7 +1745,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ✦ 链上映射桥
+   ✦ 鏈上映射橋
    ============================================================ */
 (function () {
   var root = document.getElementById('mappingBridge');
@@ -1897,7 +1897,7 @@ window.__metalScrape = (function () {
 })();
 
 /* ============================================================
-   ✦ Hero Chips · 复制 / 跳转
+   ✦ Hero Chips · 複製 / 跳轉
    ============================================================ */
 (function () {
   var chips = document.querySelectorAll('.hero-chip[data-action]');
@@ -1908,7 +1908,7 @@ window.__metalScrape = (function () {
     if (!label) return;
     var original = label.textContent;
     chip.classList.add('is-copied');
-    label.textContent = '已复制 ✓';
+    label.textContent = '已複製 ✓';
     setTimeout(function () {
       chip.classList.remove('is-copied');
       label.textContent = original;
@@ -1944,9 +1944,9 @@ window.__metalScrape = (function () {
         if (!text) return;
         copyText(text).then(function () {
           showCopied(chip);
-          if (window.__showToast) window.__showToast('合约地址已复制');
+          if (window.__showToast) window.__showToast('合約地址已複製');
         }).catch(function () {
-          if (window.__showToast) window.__showToast('复制失败，请长按手动复制');
+          if (window.__showToast) window.__showToast('複製失敗，請長按手動複製');
         });
 
       } else if (action === 'link') {
