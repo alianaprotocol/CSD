@@ -1,35 +1,35 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-Hant" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#060305">
 <meta name="color-scheme" content="dark">
 
-<title>$财神DAO · 全球华人第一文化 Meme IP | 链上的赛博财神庙</title>
-<meta name="description" content="$财神DAO —— 全球华人第一文化 Meme IP。从财神信仰到赛博财神庙，从华人 Meme 到全球共识。财神到，财运到；只迎财神，不砸财神。">
-<meta name="keywords" content="$财神DAO,财神到,赛博财神庙,华人Meme,文化IP,财神,数字香火,Web3">
-<meta name="author" content="$财神DAO 社区">
+<title>$財神DAO · 全球華人第一文化 Meme IP | 鏈上的賽博財神廟</title>
+<meta name="description" content="$財神DAO —— 全球華人第一文化 Meme IP。從財神信仰到賽博財神廟，從華人 Meme 到全球共識。財神到，財運到；只迎財神，不砸財神。">
+<meta name="keywords" content="$財神DAO,財神到,賽博財神廟,華人Meme,文化IP,財神,數字香火,Web3">
+<meta name="author" content="$財神DAO 社區">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://caishendao.world/">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="$财神DAO">
-<meta property="og:title" content="$财神DAO · 全球华人第一文化 Meme IP">
-<meta property="og:description" content="从财神信仰到赛博财神庙，从华人 Meme 到全球共识。财神到，财运到。">
+<meta property="og:site_name" content="$財神DAO">
+<meta property="og:title" content="$財神DAO · 全球華人第一文化 Meme IP">
+<meta property="og:description" content="從財神信仰到賽博財神廟，從華人 Meme 到全球共識。財神到，財運到。">
 <meta property="og:url" content="https://caishendao.world/">
 <meta property="og:image" content="https://caishendao.world/images/caishen.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="1200">
-<meta property="og:image:alt" content="财神到 · 赛博财神庙">
-<meta property="og:locale" content="zh_CN">
+<meta property="og:image:alt" content="財神到 · 賽博財神廟">
+<meta property="og:locale" content="zh_TW">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="$财神DAO · 全球华人第一文化 Meme IP">
-<meta name="twitter:description" content="链上的赛博财神庙 · 属于社区的数字香火">
+<meta name="twitter:title" content="$財神DAO · 全球華人第一文化 Meme IP">
+<meta name="twitter:description" content="鏈上的賽博財神廟 · 屬於社區的數字香火">
 <meta name="twitter:image" content="https://caishendao.world/images/caishen.png">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23060305'/%3E%3Ctext x='50' y='70' font-size='62' text-anchor='middle' fill='%23ffb700' font-family='monospace' font-weight='900'%3E%E8%B4%A2%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23060305'/%3E%3Ctext x='50' y='70' font-size='62' text-anchor='middle' fill='%23ffb700' font-family='monospace' font-weight='900'%3E%E8%B2%A1%3C/text%3E%3C/svg%3E">
 
 <link rel="preload" as="image" href="images/caishen.png" fetchpriority="high">
 <link rel="preload" as="image" href="images/door-left.png" fetchpriority="high">
@@ -59,27 +59,27 @@
     }
   </style>
   <div class="noscript-notice">
-    本站需要 JavaScript 才能完整显示。请启用后刷新，或直接阅读下方内容。
+    本站需要 JavaScript 才能完整顯示。請啟用後重新整理，或直接閱讀下方內容。
   </div>
 </noscript>
-<a href="#main" class="sr-only">跳到主要内容</a>
+<a href="#main" class="sr-only">跳到主要內容</a>
 
 <div class="hud hud-tl" aria-hidden="true">
   <i class="fas fa-circle-nodes"></i> CSD.ONLINE
 </div>
 <div class="hud hud-tr" aria-hidden="true">
-  <i class="fas fa-cube"></i> BLOCK <span id="blockNum" class="mono">#加载中...</span>
+  <i class="fas fa-cube"></i> BLOCK <span id="blockNum" class="mono">#載入中...</span>
 </div>
 <div class="hud hud-bl" aria-hidden="true">
-  <i class="fas fa-shield-halved"></i> 数字香火 · 不可砸财神
+  <i class="fas fa-shield-halved"></i> 數字香火 · 不可砸財神
 </div>
 
 <canvas id="smoke-canvas" aria-hidden="true"></canvas>
 
 <!-- ============================================================
-     赛博庙门 · 3D 宫门（图片版）
+     賽博廟門 · 3D 宮門（圖片版）
      ============================================================ -->
-<div id="gate" role="dialog" aria-label="财神到入场仪式" aria-modal="true">
+<div id="gate" role="dialog" aria-label="財神到入場儀式" aria-modal="true">
 
   <div class="gate-inner" aria-hidden="true">
     <span class="gate-inner-glow"></span>
@@ -90,17 +90,17 @@
   <div class="gate-lintel" aria-hidden="true">
     <span class="lintel-bar"></span>
     <span class="lintel-frame">
-      <span class="lintel-text">$财神DAO</span>
+      <span class="lintel-text">$財神DAO</span>
     </span>
     <span class="lintel-bar"></span>
   </div>
 
   <div class="gate-door gate-door-left">
-    <img class="door-image" src="images/door-left.png" alt="财神左门" loading="eager" decoding="async" draggable="false">
+    <img class="door-image" src="images/door-left.png" alt="財神左門" loading="eager" decoding="async" draggable="false">
   </div>
 
   <div class="gate-door gate-door-right">
-    <img class="door-image" src="images/door-right.png" alt="财神右门" loading="eager" decoding="async" draggable="false">
+    <img class="door-image" src="images/door-right.png" alt="財神右門" loading="eager" decoding="async" draggable="false">
   </div>
 
   <div class="gate-seam" aria-hidden="true"></div>
@@ -111,62 +111,62 @@
 
   <div class="gate-hint">
     <i class="fas fa-hand-pointer" aria-hidden="true"></i>
-    <span>轻叩门环 · 财神开门</span>
+    <span>輕叩門環 · 財神開門</span>
   </div>
 
   <div class="fortune-stage">
-    <div class="bag" id="fortuneBag" role="button" tabindex="0" aria-label="点击财神锦囊，开出今日财神录">
+    <div class="bag" id="fortuneBag" role="button" tabindex="0" aria-label="點擊財神錦囊，開出今日財神錄">
       <div class="bag-halo" aria-hidden="true"></div>
-      <img class="bag-img" src="images/bag.png" alt="财神锦囊" draggable="false" loading="lazy" decoding="async">
+      <img class="bag-img" src="images/bag.png" alt="財神錦囊" draggable="false" loading="lazy" decoding="async">
       <div class="bag-fallback-inner" aria-hidden="true">
         <div class="fb-top"></div>
         <div class="fb-body">
-          <span class="fb-char">财</span>
+          <span class="fb-char">財</span>
         </div>
         <div class="fb-tie"></div>
       </div>
-      <div class="bag-hint">点击锦囊 · 开财神录</div>
+      <div class="bag-hint">點擊錦囊 · 開財神錄</div>
     </div>
 
     <div class="flash" id="fortuneFlash" aria-hidden="true"></div>
 
-    <div class="scroll-card" id="fortuneScroll" role="dialog" aria-label="今日财神录">
+    <div class="scroll-card" id="fortuneScroll" role="dialog" aria-label="今日財神錄">
       <div class="sc-deity" aria-hidden="true">
         <img src="images/caishen.png" alt="" loading="eager" decoding="async">
       </div>
-      <div class="sc-title">今日财神录</div>
+      <div class="sc-title">今日財神錄</div>
       <div class="sc-subtitle">CAISHEN · DAILY RECORD</div>
 
       <div class="sc-divider" aria-hidden="true">
         <span></span><i class="fas fa-coins"></i><span></span>
       </div>
 
-      <div class="sc-bless" id="scBless">恭喜发财</div>
-      <div class="sc-text" id="scText">财神到，财运到，开门见喜。</div>
+      <div class="sc-bless" id="scBless">恭喜發財</div>
+      <div class="sc-text" id="scText">財神到，財運到，開門見喜。</div>
 
       <div class="sc-grid">
         <div class="sc-cell">
-          <div class="sc-cell-label">财神方位</div>
+          <div class="sc-cell-label">財神方位</div>
           <div class="sc-cell-value" id="scDir">正西</div>
         </div>
         <div class="sc-cell">
           <div class="sc-cell-label">今日干支 · 值日</div>
-          <div class="sc-cell-value" id="scGanzhi">庚申日 · 开日</div>
+          <div class="sc-cell-value" id="scGanzhi">庚申日 · 開日</div>
         </div>
       </div>
 
       <div class="sc-line good">
         <div class="sc-line-label">宜</div>
-        <div class="sc-line-value" id="scGood">出行 · 求财 · 祈福</div>
+        <div class="sc-line-value" id="scGood">出行 · 求財 · 祈福</div>
       </div>
 
       <div class="sc-line bad">
         <div class="sc-line-label">忌</div>
-        <div class="sc-line-value" id="scBad">动土 · 开仓 · 诉讼</div>
+        <div class="sc-line-value" id="scBad">動土 · 開倉 · 訴訟</div>
       </div>
 
       <button class="sc-btn" type="button" id="fortuneEnter">
-        <i class="fas fa-scroll" aria-hidden="true"></i> 收下财神录 · 进入
+        <i class="fas fa-scroll" aria-hidden="true"></i> 收下財神錄 · 進入
       </button>
     </div>
   </div>
@@ -174,35 +174,35 @@
 
 <div id="progress" aria-hidden="true"></div>
 
-<div id="censer" role="button" tabindex="0" aria-label="阅读进度 0/6，读完可领财神符">
+<div id="censer" role="button" tabindex="0" aria-label="閱讀進度 0/6，讀完可領財神符">
   <div class="censer-deity" aria-hidden="true">
     <img src="images/caishen.png" alt="" loading="lazy" decoding="async" />
   </div>
-  <div class="censer-count">进度 <b>0</b>/6</div>
+  <div class="censer-count">進度 <b>0</b>/6</div>
 </div>
 <main id="main" class="wrap">
 <header class="hero">
     <div class="hero-badge">
-      <i class="fas fa-dragon" aria-hidden="true"></i> 文化 × MEME × 链上共识
+      <i class="fas fa-dragon" aria-hidden="true"></i> 文化 × MEME × 鏈上共識
     </div>
     <div class="hero-deity" aria-hidden="true">
       <img src="images/caishen.png" alt="" width="480" height="480" loading="eager" decoding="async" fetchpriority="high" />
     </div>
     <h1>
       <i class="fas fa-coins" aria-hidden="true"></i>
-      <span class="glitch" data-text="$财神DAO">$财神DAO</span>
+      <span class="glitch" data-text="$財神DAO">$財神DAO</span>
       <i class="fas fa-coins" aria-hidden="true"></i>
     </h1>
     <p class="hero-sub">
-      全球华人第一文化 Meme IP<br>
-      链上的赛博财神庙 · 属于社区的数字香火
+      全球華人第一文化 Meme IP<br>
+      鏈上的賽博財神廟 · 屬於社區的數字香火
     </p>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-chips">
   <span class="hero-chip" data-action="copy"
         data-copy="68Fya6TgdrYeVDSy2zxsEq8uFxxzEyzMTPhLwM816868"
         role="button" tabindex="0"
-        aria-label="复制合约地址">
+        aria-label="複製合約地址">
     <i class="fas fa-copy" aria-hidden="true"></i>
     <span class="hero-chip-label">CA: 68Fya...6868</span>
   </span>
@@ -210,9 +210,9 @@
   <span class="hero-chip" data-action="link"
         data-href="tokenomics.html" data-target="_blank"
         role="link" tabindex="0"
-        aria-label="查看代币经济">
+        aria-label="查看代幣經濟">
     <i class="fas fa-coins" aria-hidden="true"></i>
-    <span class="hero-chip-label">代币经济</span>
+    <span class="hero-chip-label">代幣經濟</span>
   </span>
 </div>
   </header>
@@ -220,17 +220,17 @@
   <aside class="notice" role="note">
     <i class="fas fa-circle-info" aria-hidden="true"></i>
     <div>
-      <strong>声明：</strong>本站为文化品牌叙事与社区传播资料，<strong>不构成任何投资建议</strong>。
-      加密资产风险极高，请理性参与并遵守当地法律法规。
+      <strong>聲明：</strong>本站為文化品牌敘事與社區傳播資料，<strong>不構成任何投資建議</strong>。
+      加密資產風險極高，請理性參與並遵守當地法律法規。
     </div>
   </aside>
 
-  <nav class="toc" aria-label="文档目录">
+  <nav class="toc" aria-label="文件目錄">
     <div class="toc-head">
       <span class="toc-head-title">
         <i class="fas fa-terminal" aria-hidden="true"></i>
-        INDEX · 目录
-        <span class="mono-mini">/ 六爻链上协议</span>
+        INDEX · 目錄
+        <span class="mono-mini">/ 六爻鏈上協議</span>
       </span>
       <span class="toc-head-meta" aria-live="polite">
         <b id="tocProgressNum">0</b>
@@ -244,8 +244,8 @@
           <span class="toc-idx" aria-hidden="true">001</span>
           <span class="toc-sym" aria-hidden="true">☰</span>
           <span class="toc-body">
-            <span class="toc-zh">缘起 · 为什么是财神</span>
-            <span class="toc-sub">乾为天 · 万象之始</span>
+            <span class="toc-zh">緣起 · 為什麼是財神</span>
+            <span class="toc-sub">乾為天 · 萬象之始</span>
           </span>
           <span class="toc-en">WHY CAISHEN</span>
           <span class="toc-state">
@@ -260,8 +260,8 @@
           <span class="toc-idx" aria-hidden="true">002</span>
           <span class="toc-sym" aria-hidden="true">☷</span>
           <span class="toc-body">
-            <span class="toc-zh">是什么 · 赛博财神庙</span>
-            <span class="toc-sub">坤为地 · 承载万物</span>
+            <span class="toc-zh">是什麼 · 賽博財神廟</span>
+            <span class="toc-sub">坤為地 · 承載萬物</span>
           </span>
           <span class="toc-en">CYBER TEMPLE</span>
           <span class="toc-state">
@@ -276,8 +276,8 @@
           <span class="toc-idx" aria-hidden="true">003</span>
           <span class="toc-sym" aria-hidden="true">☶</span>
           <span class="toc-body">
-            <span class="toc-zh">铁律 · 不可砸财神</span>
-            <span class="toc-sub">艮为山 · 不可动摇</span>
+            <span class="toc-zh">鐵律 · 不可砸財神</span>
+            <span class="toc-sub">艮為山 · 不可動搖</span>
           </span>
           <span class="toc-en">NEVER DUMP</span>
           <span class="toc-state">
@@ -292,8 +292,8 @@
           <span class="toc-idx" aria-hidden="true">004</span>
           <span class="toc-sym" aria-hidden="true">☲</span>
           <span class="toc-body">
-            <span class="toc-zh">资产 · 我们有什么</span>
-            <span class="toc-sub">离为火 · 光耀四方</span>
+            <span class="toc-zh">資產 · 我們有什麼</span>
+            <span class="toc-sub">離為火 · 光耀四方</span>
           </span>
           <span class="toc-en">IP ASSETS</span>
           <span class="toc-state">
@@ -308,8 +308,8 @@
           <span class="toc-idx" aria-hidden="true">005</span>
           <span class="toc-sym" aria-hidden="true">☴</span>
           <span class="toc-body">
-            <span class="toc-zh">路线 · 我们往哪走</span>
-            <span class="toc-sub">巽为风 · 无形致远</span>
+            <span class="toc-zh">路線 · 我們往哪走</span>
+            <span class="toc-sub">巽為風 · 無形致遠</span>
           </span>
           <span class="toc-en">ROADMAP</span>
           <span class="toc-state">
@@ -324,8 +324,8 @@
           <span class="toc-idx" aria-hidden="true">006</span>
           <span class="toc-sym" aria-hidden="true">☱</span>
           <span class="toc-body">
-            <span class="toc-zh">加入 · 你怎么参与</span>
-            <span class="toc-sub">兑为泽 · 汇聚成海</span>
+            <span class="toc-zh">加入 · 你怎麼參與</span>
+            <span class="toc-sub">兌為澤 · 匯聚成海</span>
           </span>
           <span class="toc-en">JOIN US</span>
           <span class="toc-state">
@@ -339,7 +339,7 @@
   </nav>
 
   <section id="s0" aria-labelledby="s0-title">
-    <h2 id="s0-title"><i class="fas fa-feather" aria-hidden="true"></i> 缘起 · 为什么是财神</h2>
+    <h2 id="s0-title"><i class="fas fa-feather" aria-hidden="true"></i> 緣起 · 為什麼是財神</h2>
 
     <div class="invitation" id="csInvitation">
       <span class="inv-corner inv-corner-tl" aria-hidden="true"></span>
@@ -348,10 +348,10 @@
       <span class="inv-corner inv-corner-br" aria-hidden="true"></span>
       <div class="inv-stamp" aria-hidden="true">
         <span class="inv-stamp-frame"></span>
-        <span class="inv-stamp-text">财<br>神<br>到</span>
+        <span class="inv-stamp-text">財<br>神<br>到</span>
       </div>
       <div class="inv-head">
-        <div class="inv-title">致全球华人</div>
+        <div class="inv-title">致全球華人</div>
         <div class="inv-subtitle">A LETTER · TO EVERY CHINESE</div>
       </div>
       <div class="inv-sep" aria-hidden="true">
@@ -361,10 +361,10 @@
       </div>
       <div class="inv-body">
         <p class="inv-line">
-          在纽约的地铁里，在吉隆坡的茶餐室，在伦敦的唐人街，只要春节一到，总有一句"恭喜发财"响起。
+          在紐約的地鐵裡，在吉隆坡的茶餐室，在倫敦的唐人街，只要春節一到，總有一句「恭喜發財」響起。
         </p>
         <p class="inv-line inv-line-em">
-          它不需要翻译，不需要解释。
+          它不需要翻譯，不需要解釋。
         </p>
         <div class="inv-dual">
           <div class="inv-side inv-side-west">
@@ -373,7 +373,7 @@
             </div>
             <div class="inv-side-name">Doge</div>
             <div class="inv-side-year">2013</div>
-            <div class="inv-side-desc">互联网的偶然</div>
+            <div class="inv-side-desc">互聯網的偶然</div>
           </div>
           <div class="inv-vs" aria-hidden="true">
             <span class="inv-vs-line"></span>
@@ -384,25 +384,25 @@
             <div class="inv-side-icon" aria-hidden="true">
               <i class="fas fa-coins"></i>
             </div>
-            <div class="inv-side-name">财神</div>
+            <div class="inv-side-name">財神</div>
             <div class="inv-side-year">千年</div>
-            <div class="inv-side-desc">华人的必然</div>
+            <div class="inv-side-desc">華人的必然</div>
           </div>
         </div>
         <p class="inv-line">
-          我们不发明新符号，我们唤醒一个古老符号。把千年财神信仰，带进 Web3，带进 Meme，带进全球华人的社区。
+          我們不發明新符號，我們喚醒一個古老符號。把千年財神信仰，帶進 Web3，帶進 Meme，帶進全球華人的社區。
         </p>
       </div>
       <div class="inv-sign">
         <div class="inv-sign-row">
-          <span class="inv-sign-label">如果说</span>
-          <span class="inv-sign-text">比特币 = 数字黄金</span>
+          <span class="inv-sign-label">如果說</span>
+          <span class="inv-sign-text">比特幣 = 數字黃金</span>
         </div>
         <div class="inv-sign-final">
-          <span class="inv-sign-label">那么</span>
-          <span class="inv-final-gold">$财神DAO</span>
+          <span class="inv-sign-label">那麼</span>
+          <span class="inv-final-gold">$財神DAO</span>
           <span class="inv-sign-eq">=</span>
-          <span class="inv-final-fire">数字香火</span>
+          <span class="inv-final-fire">數字香火</span>
         </div>
         <div class="inv-sign-seal" aria-hidden="true">
           <i class="fas fa-fire"></i>
@@ -411,7 +411,7 @@
       </div>
     </div>
 
-    <h3><i class="fas fa-circle-nodes" aria-hidden="true"></i> 为什么财神能成为全球华人第一 IP？</h3>
+    <h3><i class="fas fa-circle-nodes" aria-hidden="true"></i> 為什麼財神能成為全球華人第一 IP？</h3>
 
     <div class="scanner" id="cultureScanner">
       <div class="scanner-bar">
@@ -425,61 +425,61 @@
         <li class="scan-row" data-i="0">
           <div class="scan-head">
             <span class="scan-idx mono">[001]</span>
-            <span class="scan-name">文化最大公约数</span>
+            <span class="scan-name">文化最大公約數</span>
             <span class="scan-pct mono" aria-hidden="true"><b>0</b><i>%</i></span>
           </div>
           <div class="scan-track" aria-hidden="true"><div class="scan-fill"></div></div>
-          <p class="scan-desc">只要有华人的地方，就有财神、红包、春联、"恭喜发财"。文化范围 = 全球华人半径。</p>
+          <p class="scan-desc">只要有華人的地方，就有財神、紅包、春聯、「恭喜發財」。文化範圍 = 全球華人半徑。</p>
         </li>
         <li class="scan-row" data-i="1">
           <div class="scan-head">
             <span class="scan-idx mono">[002]</span>
-            <span class="scan-name">情绪最大公约数</span>
+            <span class="scan-name">情緒最大公約數</span>
             <span class="scan-pct mono" aria-hidden="true"><b>0</b><i>%</i></span>
           </div>
           <div class="scan-track" aria-hidden="true"><div class="scan-fill"></div></div>
-          <p class="scan-desc">财神不只是钱，是好运、团圆、希望、开门红——中国人对美好生活最直白的祝愿。</p>
+          <p class="scan-desc">財神不只是錢，是好運、團圓、希望、開門紅——中國人對美好生活最直白的祝願。</p>
         </li>
         <li class="scan-row" data-i="2">
           <div class="scan-head">
             <span class="scan-idx mono">[003]</span>
-            <span class="scan-name">传播最大公约数</span>
+            <span class="scan-name">傳播最大公約數</span>
             <span class="scan-pct mono" aria-hidden="true"><b>0</b><i>%</i></span>
           </div>
           <div class="scan-track" aria-hidden="true"><div class="scan-fill"></div></div>
-          <p class="scan-desc">"财神到"三个字，本身就是祝福、表情包、一首歌、一场仪式，天生适合传播。</p>
+          <p class="scan-desc">「財神到」三個字，本身就是祝福、表情包、一首歌、一場儀式，天生適合傳播。</p>
         </li>
       </ol>
       <div class="scanner-result">
         <span class="result-label mono">CONCLUSION</span>
-        <span class="result-verdict">全域覆盖 · 无法复制</span>
-        <span class="result-stamp mono">财神 = 全球华人第一文化 IP</span>
+        <span class="result-verdict">全域覆蓋 · 無法複製</span>
+        <span class="result-stamp mono">財神 = 全球華人第一文化 IP</span>
       </div>
     </div>
   </section>
 
   <section id="s1" aria-labelledby="s1-title">
-    <h2 id="s1-title"><i class="fas fa-temple" aria-hidden="true"></i> 是什么 · 赛博财神庙</h2>
+    <h2 id="s1-title"><i class="fas fa-temple" aria-hidden="true"></i> 是什麼 · 賽博財神廟</h2>
 
     <div class="cyber-temple" id="cyberTemple">
       <header class="ct-roof">
         <div class="ct-roof-arch" aria-hidden="true">
           <span class="ct-arch-line"></span>
-          <span class="ct-arch-seal">财</span>
+          <span class="ct-arch-seal">財</span>
           <span class="ct-arch-line"></span>
         </div>
         <div class="ct-roof-eyebrow">CYBER · WEALTH · TEMPLE</div>
-        <h3 class="ct-roof-title">赛博财神庙</h3>
-        <div class="ct-roof-sub">链上映射 · ON-CHAIN MAPPING</div>
+        <h3 class="ct-roof-title">賽博財神廟</h3>
+        <div class="ct-roof-sub">鏈上映射 · ON-CHAIN MAPPING</div>
       </header>
       <p class="ct-intro">
-        在 Web3 世界里，<strong>$财神DAO</strong> 不只是一串代码，<br>
-        而是传统财神文化在链上的映射。
+        在 Web3 世界裡，<strong>$財神DAO</strong> 不只是一串代碼，<br>
+        而是傳統財神文化在鏈上的映射。
       </p>
       <p class="ct-bridge">
-        财神爷不再是庙堂之上的塑像，而是社区里每一位
-        <em>持有者</em>、<em>传播者</em>、<em>建设者</em> 的
-        <strong>"精神股东"</strong>。
+        財神爺不再是廟堂之上的塑像，而是社區裡每一位
+        <em>持有者</em>、<em>傳播者</em>、<em>建設者</em> 的
+        <strong>「精神股東」</strong>。
       </p>
       <div class="ct-pillars" role="list">
         <button class="ct-pillar" data-kind="welcome" type="button" role="listitem" aria-label="迎接他，他就保佑你">
@@ -492,23 +492,23 @@
           </span>
           <span class="ct-pillar-foot" aria-hidden="true"></span>
         </button>
-        <button class="ct-pillar" data-kind="spread" type="button" role="listitem" aria-label="传播他，他就滋养你">
+        <button class="ct-pillar" data-kind="spread" type="button" role="listitem" aria-label="傳播他，他就滋養你">
           <span class="ct-pillar-cap" aria-hidden="true"></span>
           <span class="ct-pillar-inner">
             <span class="ct-pillar-icon"><i class="fas fa-bullhorn" aria-hidden="true"></i></span>
-            <span class="ct-pillar-action">传播他</span>
+            <span class="ct-pillar-action">傳播他</span>
             <span class="ct-pillar-rule" aria-hidden="true"></span>
-            <span class="ct-pillar-result">滋养你</span>
+            <span class="ct-pillar-result">滋養你</span>
           </span>
           <span class="ct-pillar-foot" aria-hidden="true"></span>
         </button>
-        <button class="ct-pillar" data-kind="dump" type="button" role="listitem" aria-label="你砸他，他就绕过你">
+        <button class="ct-pillar" data-kind="dump" type="button" role="listitem" aria-label="你砸他，他就繞過你">
           <span class="ct-pillar-cap" aria-hidden="true"></span>
           <span class="ct-pillar-inner">
             <span class="ct-pillar-icon"><i class="fas fa-hammer" aria-hidden="true"></i></span>
             <span class="ct-pillar-action">砸他</span>
             <span class="ct-pillar-rule" aria-hidden="true"></span>
-            <span class="ct-pillar-result">远离你</span>
+            <span class="ct-pillar-result">遠離你</span>
           </span>
           <span class="ct-pillar-foot" aria-hidden="true"></span>
         </button>
@@ -517,18 +517,18 @@
         <div class="ct-base-beam" aria-hidden="true"></div>
         <div class="ct-base-nodes">
           <span class="ct-node"><span class="ct-node-dot" aria-hidden="true"></span>持有者</span>
-          <span class="ct-node"><span class="ct-node-dot" aria-hidden="true"></span>传播者</span>
-          <span class="ct-node"><span class="ct-node-dot" aria-hidden="true"></span>建设者</span>
+          <span class="ct-node"><span class="ct-node-dot" aria-hidden="true"></span>傳播者</span>
+          <span class="ct-node"><span class="ct-node-dot" aria-hidden="true"></span>建設者</span>
         </div>
         <div class="ct-base-eq">
           <span class="ct-eq-op" aria-hidden="true">=</span>
-          <span class="ct-eq-word">精神股东</span>
+          <span class="ct-eq-word">精神股東</span>
           <span class="ct-eq-tag">SPIRITUAL SHAREHOLDERS</span>
         </div>
       </footer>
     </div>
 
-    <h3><i class="fas fa-arrow-right-arrow-left" aria-hidden="true"></i> 现实与链上</h3>
+    <h3><i class="fas fa-arrow-right-arrow-left" aria-hidden="true"></i> 現實與鏈上</h3>
 
     <div class="mapping-bridge" id="mappingBridge">
       <header class="mb-bar">
@@ -537,14 +537,14 @@
         <span class="mb-bar-count"><b id="mbCount">0</b> / 5 MAPPED</span>
       </header>
       <div class="mb-labels" aria-hidden="true">
-        <span class="mb-label mb-label-real">现实元素</span>
-        <span class="mb-label mb-label-chain">链上映射</span>
+        <span class="mb-label mb-label-real">現實元素</span>
+        <span class="mb-label mb-label-chain">鏈上映射</span>
       </div>
       <ul class="mb-list" role="list">
         <li class="mb-row">
           <div class="mb-side mb-side-real">
             <span class="mb-icon"><i class="fas fa-fire-flame-simple" aria-hidden="true"></i></span>
-            <span class="mb-name">香炉</span>
+            <span class="mb-name">香爐</span>
           </div>
           <div class="mb-track" aria-hidden="true">
             <span class="mb-track-pulse"></span>
@@ -552,7 +552,7 @@
           </div>
           <div class="mb-side mb-side-chain">
             <span class="mb-icon"><i class="fas fa-wallet" aria-hidden="true"></i></span>
-            <span class="mb-name">钱包</span>
+            <span class="mb-name">錢包</span>
           </div>
         </li>
         <li class="mb-row">
@@ -566,7 +566,7 @@
           </div>
           <div class="mb-side mb-side-chain">
             <span class="mb-icon"><i class="fas fa-share-nodes" aria-hidden="true"></i></span>
-            <span class="mb-name">转发</span>
+            <span class="mb-name">轉發</span>
           </div>
         </li>
         <li class="mb-row">
@@ -594,13 +594,13 @@
           </div>
           <div class="mb-side mb-side-chain">
             <span class="mb-icon"><i class="fas fa-hammer" aria-hidden="true"></i></span>
-            <span class="mb-name">建设</span>
+            <span class="mb-name">建設</span>
           </div>
         </li>
         <li class="mb-row">
           <div class="mb-side mb-side-real">
             <span class="mb-icon"><i class="fas fa-store" aria-hidden="true"></i></span>
-            <span class="mb-name">庙会</span>
+            <span class="mb-name">廟會</span>
           </div>
           <div class="mb-track" aria-hidden="true">
             <span class="mb-track-pulse"></span>
@@ -608,13 +608,13 @@
           </div>
           <div class="mb-side mb-side-chain">
             <span class="mb-icon"><i class="fas fa-users" aria-hidden="true"></i></span>
-            <span class="mb-name">社区</span>
+            <span class="mb-name">社區</span>
           </div>
         </li>
       </ul>
     </div>
 
-    <h3><i class="fas fa-hands-praying" aria-hidden="true"></i> 我们的信仰</h3>
+    <h3><i class="fas fa-hands-praying" aria-hidden="true"></i> 我們的信仰</h3>
 
     <div class="faith-shrine" id="faithShrine">
       <header class="fs-bar">
@@ -635,8 +635,8 @@
             <span class="incense-burner"></span>
           </div>
           <div class="faith-body">
-            <h4 class="faith-title">信财神</h4>
-            <p class="faith-desc">财富是善愿，不是贪婪。接财神，是接一份对未来的期许。</p>
+            <h4 class="faith-title">信財神</h4>
+            <p class="faith-desc">財富是善願，不是貪婪。接財神，是接一份對未來的期許。</p>
           </div>
         </article>
         <article class="faith-card" data-i="1">
@@ -651,8 +651,8 @@
             <span class="incense-burner"></span>
           </div>
           <div class="faith-body">
-            <h4 class="faith-title">信传播</h4>
-            <p class="faith-desc">每一次转发，都是上香；每一次分享，都是给财神爷添火。</p>
+            <h4 class="faith-title">信傳播</h4>
+            <p class="faith-desc">每一次轉發，都是上香；每一次分享，都是給財神爺添火。</p>
           </div>
         </article>
         <article class="faith-card" data-i="2">
@@ -667,8 +667,8 @@
             <span class="incense-burner"></span>
           </div>
           <div class="faith-body">
-            <h4 class="faith-title">信长期</h4>
-            <p class="faith-desc">财神偏爱团结的社区。长期主义，社区自律，彼此成就。</p>
+            <h4 class="faith-title">信長期</h4>
+            <p class="faith-desc">財神偏愛團結的社區。長期主義，社區自律，彼此成就。</p>
           </div>
         </article>
       </div>
@@ -679,7 +679,7 @@
             <span class="fs-base-seal-plaque-mid"></span>
           </span>
           <span class="fs-base-seal-dot" aria-hidden="true"></span>
-          <span class="fs-base-text">三信一体 · 数字香火</span>
+          <span class="fs-base-text">三信一體 · 數字香火</span>
           <span class="fs-base-seal-dot" aria-hidden="true"></span>
         </button>
         <span class="fs-base-line" aria-hidden="true"></span>
@@ -688,7 +688,7 @@
   </section>
 
  <section id="s2" aria-labelledby="s2-title">
-  <h2 id="s2-title"><i class="fas fa-shield-halved" aria-hidden="true"></i> 铁律 · 不可砸财神</h2>
+  <h2 id="s2-title"><i class="fas fa-shield-halved" aria-hidden="true"></i> 鐵律 · 不可砸財神</h2>
 
   <div class="sacred-law">
     <div class="law-ambient-glow" aria-hidden="true"></div>
@@ -700,44 +700,44 @@
         <div class="halo-ring"></div>
         <div class="halo-ring delay"></div>
       </div>
-      <h3 class="law-title">只迎财神，不砸财神</h3>
-      <p class="law-subtitle">谁砸财神，财神就绕过谁家走</p>
+      <h3 class="law-title">只迎財神，不砸財神</h3>
+      <p class="law-subtitle">誰砸財神，財神就繞過誰家走</p>
       <div class="law-divider" aria-hidden="true">
         <span></span><i class="fas fa-circle"></i><span></span>
       </div>
     </div>
 
     <div class="law-body">
-      <p class="law-intro">这句话不是市场操纵，而是<strong>社区文化自律</strong>。它约束的是行为，守护的是共识。</p>
+      <p class="law-intro">這句話不是市場操縱，而是<strong>社區文化自律</strong>。它約束的是行為，守護的是共識。</p>
 
       <ul class="law-list">
         <li>
           <span class="law-node" aria-hidden="true"></span>
-          <span class="law-text">不恶意诋毁社区；</span>
+          <span class="law-text">不惡意詆毀社區；</span>
         </li>
         <li>
           <span class="law-node" aria-hidden="true"></span>
-          <span class="law-text">不欺诈信任你的人；</span>
+          <span class="law-text">不欺詐信任你的人；</span>
         </li>
         <li>
           <span class="law-node" aria-hidden="true"></span>
-          <span class="law-text">不制造恐慌收割他人；</span>
+          <span class="law-text">不製造恐慌收割他人；</span>
         </li>
         <li>
           <span class="law-node" aria-hidden="true"></span>
-          <span class="law-text">不短视背叛长期共识。</span>
+          <span class="law-text">不短視背叛長期共識。</span>
         </li>
       </ul>
     </div>
 
     <div class="law-oath">
       <div class="oath-seal" aria-hidden="true">
-        <span class="seal-char">财</span>
+        <span class="seal-char">財</span>
         <div class="seal-ring"></div>
       </div>
       <div class="oath-text">
-        <p>你接财神进门，就要好好供着。</p>
-        <p>坚定持有，传播共识，建设社区，就是给财神爷上香。</p>
+        <p>你接財神進門，就要好好供著。</p>
+        <p>堅定持有，傳播共識，建設社區，就是給財神爺上香。</p>
       </div>
       <div class="oath-sign" aria-hidden="true">SIGNED: CAISHEN.DAO</div>
     </div>
@@ -745,8 +745,8 @@
 </section>
 
  <section id="s3" aria-labelledby="s3-title">
-  <h2 id="s3-title"><i class="fas fa-gem" aria-hidden="true"></i> 资产 · 我们有什么</h2>
-  <p>$财神DAO 的 IP 系统由四块构成，每一块都指向同一个词：<strong>财神到</strong>。</p>
+  <h2 id="s3-title"><i class="fas fa-gem" aria-hidden="true"></i> 資產 · 我們有什麼</h2>
+  <p>$財神DAO 的 IP 系統由四塊構成，每一塊都指向同一個詞：<strong>財神到</strong>。</p>
 
   <div class="asset-matrix">
     <div class="matrix-grid-bg" aria-hidden="true"></div>
@@ -764,8 +764,8 @@
         <i class="fas fa-music" aria-hidden="true"></i>
       </div>
 
-      <h4 class="node-title">主题曲《财神到》</h4>
-      <p class="node-desc">社区集结号。关键节点播放，形成条件反射：主题曲一响，财神到现场。</p>
+      <h4 class="node-title">主題曲《財神到》</h4>
+      <p class="node-desc">社區集結號。關鍵節點播放，形成條件反射：主題曲一響，財神到現場。</p>
 
       <div class="node-scan-line" aria-hidden="true"></div>
     </div>
@@ -783,8 +783,8 @@
         <i class="fas fa-palette" aria-hidden="true"></i>
       </div>
 
-      <h4 class="node-title">视觉系统</h4>
-      <p class="node-desc">红金配色、财神形象、元宝、红包、祥云、铜钱、鞭炮、庙会。所有视觉指向“财神到”。</p>
+      <h4 class="node-title">視覺系統</h4>
+      <p class="node-desc">紅金配色、財神形象、元寶、紅包、祥雲、銅錢、鞭炮、廟會。所有視覺指向「財神到」。</p>
 
       <div class="node-scan-line" aria-hidden="true"></div>
     </div>
@@ -802,8 +802,8 @@
         <i class="fas fa-terminal" aria-hidden="true"></i>
       </div>
 
-      <h4 class="node-title">口令系统</h4>
-      <p class="node-desc">接财神 · 不可砸财神 · 财神到财运到 · 每一次传播，都是给财神上香。</p>
+      <h4 class="node-title">口令系統</h4>
+      <p class="node-desc">接財神 · 不可砸財神 · 財神到財運到 · 每一次傳播，都是給財神上香。</p>
 
       <div class="node-scan-line" aria-hidden="true"></div>
     </div>
@@ -821,8 +821,8 @@
         <i class="fas fa-fire" aria-hidden="true"></i>
       </div>
 
-      <h4 class="node-title">仪式系统</h4>
-      <p class="node-desc">每日一接 · 每周一香 · 每月一福 · 春节全球华人线上财神庙会。</p>
+      <h4 class="node-title">儀式系統</h4>
+      <p class="node-desc">每日一接 · 每週一香 · 每月一福 · 春節全球華人線上財神廟會。</p>
 
       <div class="node-scan-line" aria-hidden="true"></div>
     </div>
@@ -831,7 +831,7 @@
 </section>
 
   <section id="s4" aria-labelledby="s4-title">
-  <h2 id="s4-title"><i class="fas fa-stairs" aria-hidden="true"></i> 路线 · 我们往哪走</h2>
+  <h2 id="s4-title"><i class="fas fa-stairs" aria-hidden="true"></i> 路線 · 我們往哪走</h2>
 
   <div class="odyssey-path">
     <div class="odyssey-spine" aria-hidden="true">
@@ -846,8 +846,8 @@
       <div class="odyssey-card">
         <div class="card-holo-bg" aria-hidden="true"></div>
         <span class="odyssey-phase">PHASE ONE · 迎神</span>
-        <h5>财神到，财运到</h5>
-        <p>让"财神到"三个字铺满全球华人社群，让更多人听见、看见、记住。</p>
+        <h5>財神到，財運到</h5>
+        <p>讓「財神到」三個字鋪滿全球華人社群，讓更多人聽見、看見、記住。</p>
         <div class="card-scanline" aria-hidden="true"></div>
       </div>
     </div>
@@ -859,9 +859,9 @@
       </div>
       <div class="odyssey-card">
         <div class="card-holo-bg" aria-hidden="true"></div>
-        <span class="odyssey-phase">PHASE TWO · 聚财</span>
-        <h5>文化 × Meme × 社区</h5>
-        <p>把传播与共识绑定，让每一次分享，都是把财神请进更多人的钱包。</p>
+        <span class="odyssey-phase">PHASE TWO · 聚財</span>
+        <h5>文化 × Meme × 社區</h5>
+        <p>把傳播與共識綁定，讓每一次分享，都是把財神請進更多人的錢包。</p>
         <div class="card-scanline" aria-hidden="true"></div>
       </div>
     </div>
@@ -873,9 +873,9 @@
       </div>
       <div class="odyssey-card">
         <div class="card-holo-bg" aria-hidden="true"></div>
-        <span class="odyssey-phase">PHASE THREE · 传福</span>
-        <h5>让传播成为社区的一部分</h5>
-        <p>从 Meme 走向文化符号，让 $财神DAO 成为华人 Web3 世界的精神符号。</p>
+        <span class="odyssey-phase">PHASE THREE · 傳福</span>
+        <h5>讓傳播成為社區的一部分</h5>
+        <p>從 Meme 走向文化符號，讓 $財神DAO 成為華人 Web3 世界的精神符號。</p>
         <div class="card-scanline" aria-hidden="true"></div>
       </div>
     </div>
@@ -883,8 +883,8 @@
 </section>
 
  <section id="s5" aria-labelledby="s5-title">
-  <h2 id="s5-title"><i class="fas fa-handshake-angle" aria-hidden="true"></i> 加入 · 你怎么参与</h2>
-  <p>财神不渡无缘之人，但财神偏爱团结的社区。三种方式，任选其一：</p>
+  <h2 id="s5-title"><i class="fas fa-handshake-angle" aria-hidden="true"></i> 加入 · 你怎麼參與</h2>
+  <p>財神不渡無緣之人，但財神偏愛團結的社區。三種方式，任選其一：</p>
 
   <div class="gateway-grid">
     <div class="gateway-card">
@@ -894,8 +894,8 @@
         <i class="fas fa-hand-holding-heart" aria-hidden="true"></i>
       </div>
       <div class="gateway-content">
-        <h5>接财神</h5>
-        <p>加入社群，每日一接。让财神住进你的钱包，也让你的钱包住进共识。</p>
+        <h5>接財神</h5>
+        <p>加入社群，每日一接。讓財神住進你的錢包，也讓你的錢包住進共識。</p>
       </div>
       <div class="gateway-scanline" aria-hidden="true"></div>
     </div>
@@ -907,8 +907,8 @@
         <i class="fas fa-bullhorn" aria-hidden="true"></i>
       </div>
       <div class="gateway-content">
-        <h5>传财神</h5>
-        <p>转发内容，请财神进群。每一次传播，都是给财神上香，也是为自己积攒福报。</p>
+        <h5>傳財神</h5>
+        <p>轉發內容，請財神進群。每一次傳播，都是給財神上香，也是為自己積攢福報。</p>
       </div>
       <div class="gateway-scanline" aria-hidden="true"></div>
     </div>
@@ -920,8 +920,8 @@
         <i class="fas fa-shield-halved" aria-hidden="true"></i>
       </div>
       <div class="gateway-content">
-        <h5>守财神</h5>
-        <p>长期持有，参与建设。只迎不砸，就是这个社区最稀缺的品格。</p>
+        <h5>守財神</h5>
+        <p>長期持有，參與建設。只迎不砸，就是這個社區最稀缺的品格。</p>
       </div>
       <div class="gateway-scanline" aria-hidden="true"></div>
     </div>
@@ -933,12 +933,12 @@
       <div class="social-glow" aria-hidden="true"></div>
     </a>
 
-    <a href="https://x.com/caishendaoworld" target="_blank" rel="noopener noreferrer" class="social-node" aria-label="关注 X（Twitter）">
+    <a href="https://x.com/caishendaoworld" target="_blank" rel="noopener noreferrer" class="social-node" aria-label="關注 X（Twitter）">
       <div class="social-icon-wrap"><i class="fab fa-x-twitter" aria-hidden="true"></i></div>
       <div class="social-glow" aria-hidden="true"></div>
     </a>
 
-    <a href="https://ant.fun/app-invite/?code=RmrnJBvZ" target="_blank" rel="noopener noreferrer" class="social-node" aria-label="访问 AntFun">
+    <a href="https://ant.fun/app-invite/?code=RmrnJBvZ" target="_blank" rel="noopener noreferrer" class="social-node" aria-label="訪問 AntFun">
       <div class="social-icon-wrap">
         <img src="images/antfun.png" alt="AntFun" class="social-img" width="40" height="40" loading="lazy" decoding="async">
 <i class="fas fa-dice social-img-fallback" aria-hidden="true"></i>
@@ -946,7 +946,7 @@
       <div class="social-glow" aria-hidden="true"></div>
     </a>
 
-    <a href="https://lock.jup.ag/token/68Fya6TgdrYeVDSy2zxsEq8uFxxzEyzMTPhLwM816868" target="_blank" rel="noopener noreferrer" class="social-node" aria-label="访问 Jupiter">
+    <a href="https://lock.jup.ag/token/68Fya6TgdrYeVDSy2zxsEq8uFxxzEyzMTPhLwM816868" target="_blank" rel="noopener noreferrer" class="social-node" aria-label="訪問 Jupiter">
       <div class="social-icon-wrap">
         <img src="images/lock.svg" alt="Jupiter" class="social-img" width="40" height="40" loading="lazy" decoding="async">
 <i class="fas fa-rocket social-img-fallback" aria-hidden="true"></i>
@@ -954,7 +954,7 @@
 
       <div class="social-glow" aria-hidden="true"></div>
     </a>
-    <a href="https://solscan.io/token/68Fya6TgdrYeVDSy2zxsEq8uFxxzEyzMTPhLwM816868" target="_blank" rel="noopener noreferrer" class="social-node" aria-label="访问 Solscan">
+    <a href="https://solscan.io/token/68Fya6TgdrYeVDSy2zxsEq8uFxxzEyzMTPhLwM816868" target="_blank" rel="noopener noreferrer" class="social-node" aria-label="訪問 Solscan">
       <div class="social-icon-wrap">
         <img src="images/sol.png" alt="Solscan" class="social-img" width="40" height="40" loading="lazy" decoding="async">
 <i class="fas fa-rocket social-img-fallback" aria-hidden="true"></i>
@@ -977,10 +977,10 @@
         <div class="cta-seal-ring"></div>
       </div>
       <i class="fas fa-scroll charm-cta-icon" aria-hidden="true"></i>
-      <h4>领取你的财神符</h4>
-      <p id="charmCtaHint">读完 6 章内容，即可生成属于你的财神符。</p>
+      <h4>領取你的財神符</h4>
+      <p id="charmCtaHint">讀完 6 章內容，即可生成屬於你的財神符。</p>
       <button type="button" id="charmCtaBtn" disabled aria-describedby="charmCtaHint">
-        <i class="fas fa-lock" aria-hidden="true"></i> 未解锁
+        <i class="fas fa-lock" aria-hidden="true"></i> 未解鎖
       </button>
     </div>
   </div>
@@ -1008,13 +1008,13 @@
   </div>
 
   <div class="footer-main">
-    各位家人，财神到，财运到。<br>
-    守住 $财神DAO，就是守住财神爷。
+    各位家人，財神到，財運到。<br>
+    守住 $財神DAO，就是守住財神爺。
   </div>
 
   <div class="footer-sub">
-    不可砸财神，财神自然保你账户长红。<br>
-    让每一次传播，都成为社区的一部分。
+    不可砸財神，財神自然保你帳戶長紅。<br>
+    讓每一次傳播，都成為社區的一部分。
   </div>
 
   <div class="footer-divider" aria-hidden="true">
@@ -1028,30 +1028,30 @@
       <i class="fas fa-triangle-exclamation"></i>
     </div>
     <div class="warn-text">
-      本站为文化品牌叙事与社区传播资料，不构成任何投资建议。<br>
-      加密资产风险极高，请理性参与，遵守当地法律法规。
+      本站為文化品牌敘事與社區傳播資料，不構成任何投資建議。<br>
+      加密資產風險極高，請理性參與，遵守當地法律法規。
     </div>
   </div>
 </footer>
 </main>
 
-<button id="toTop" type="button" aria-label="回到顶部">
+<button id="toTop" type="button" aria-label="回到頂部">
   <i class="fas fa-arrow-up" aria-hidden="true"></i>
 </button>
 
-<div id="charmModal" role="dialog" aria-label="我的财神符" aria-modal="true">
+<div id="charmModal" role="dialog" aria-label="我的財神符" aria-modal="true">
   <div class="charm-box">
-    <button class="charm-close" type="button" aria-label="关闭">
+    <button class="charm-close" type="button" aria-label="關閉">
       <i class="fas fa-xmark" aria-hidden="true"></i>
     </button>
     <div class="charm-box-title">CAISHEN TALISMAN</div>
-    <div class="charm-box-sub">保存分享 · 财神常住你家</div>
+    <div class="charm-box-sub">保存分享 · 財神常住你家</div>
     <div class="charm-preview">
-      <img id="charmImg" alt="财神符分享图" />
+      <img id="charmImg" alt="財神符分享圖" />
     </div>
     <div class="charm-actions">
       <button class="btn-primary" type="button" id="charmDownload">
-        <i class="fas fa-download" aria-hidden="true"></i> 保存图片
+        <i class="fas fa-download" aria-hidden="true"></i> 保存圖片
       </button>
       <button class="btn-secondary" type="button" id="charmShare">
         <i class="fas fa-share-nodes" aria-hidden="true"></i> 分享
